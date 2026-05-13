@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Toss - Decision Maker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🪙 Coin Toss Decision Maker</h1>
+            <p>Can't decide? Let luck choose for you!</p>
+        </header>
+
+        <main>
+            <div class="setup-section">
+                <div class="input-group">
+                    <label for="heads-option">Heads represents:</label>
+                    <input type="text" id="heads-option" placeholder="e.g., Yes, Go, Coffee" value="Heads">
+                </div>
+
+                <div class="input-group">
+                    <label for="tails-option">Tails represents:</label>
+                    <input type="text" id="tails-option" placeholder="e.g., No, Stay, Tea" value="Tails">
+                </div>
+
+                <button id="toss-btn" class="toss-btn">🎲 TOSS COIN</button>
+            </div>
+
+            <div id="coin-container" class="coin-container hidden">
+                <div id="coin" class="coin">
+                    <div class="coin-face front">
+                        <span>HEADS</span>
+                    </div>
+                    <div class="coin-face back">
+                        <span>TAILS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <div class="result-card">
+                    <h2>Result</h2>
+                    <p id="result-value" class="result-value">Heads</p>
+                    <p id="result-meaning" class="result-meaning"></p>
+                    <button id="reset-btn" class="reset-btn">Toss Again</button>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <h3>Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="stat-label">Heads</span>
+                        <span id="heads-count" class="stat-value">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Tails</span>
+                        <span id="tails-count" class="stat-value">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Total Tosses</span>
+                        <span id="total-tosses" class="stat-value">0</span>
+                    </div>
+                </div>
+                <button id="clear-stats-btn" class="clear-stats-btn">Clear Stats</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Make better decisions with the power of randomness! 🎯</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
